@@ -1,13 +1,13 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=your-github-venzqs&label=𑄝꠹‎+++&&color=f4e8bb)
+![](https://komarev.com/ghpvc/?username=your-github-venzqs&label=𑄝꠹‎+++&&color=9fd8f3)
 
 ︶⁀✧⁀︶
  
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=sm%C3%B8llt%C3%B8m.w.&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 
-$\color{#cfe2bf}{\textbf{m/w}}$
+$\color{#ebc49b}{\textbf{m/w}}$
  
 [zai](https://github.com/naibluver) [rae](https://github.com/fashlon)‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎  ‎ ‎‎‎ ‎♡︎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ [nav](https://github.com/Yaoigod) [cal](https://github.com/DASElN) 
 
