@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=your-github-venzqs&label=𑄝꠹‎+++&&color=e9e4ef)
+![](https://komarev.com/ghpvc/?username=your-github-venzqs&label=𑄝꠹‎+++&&color=b2a1c8)
 
 ︶⁀✧⁀︶
  
