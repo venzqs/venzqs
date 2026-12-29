@@ -47,10 +47,6 @@ scarycat duo :)
 all other my friends who don't have github, i love them all! #joy <3
 <br>
 
-[ok koda!](https://fluffle.cc/venkoda)
-<br>
-koda being weird! yo i need to update this. lazy.
-<br>
 
 $\color{#b3e0ff}{\textbf{and the universe said,}}$
 <br>
